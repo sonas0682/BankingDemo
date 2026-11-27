@@ -1,0 +1,1 @@
+document.querySelector('#login').onsubmit=async e=>{e.preventDefault();let r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:username.value,password:password.value})}),d=await r.json();if(r.ok){sessionStorage.sid=d.session_id;location='/dashboard'}else error.textContent=d.detail?.message||'Unable to sign in.'}

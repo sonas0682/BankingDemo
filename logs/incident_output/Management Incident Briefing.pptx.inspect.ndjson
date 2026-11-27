@@ -1,0 +1,88 @@
+{"kind":"deck","id":"pr/mjk61n","name":"Deck"}
+{"kind":"layout","layoutId":"10ce9105-8488-4dfb-a342-ad0b96f06760","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"f56901ff-03cb-4bdd-910b-995325a94071","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/q2rj24","slide":1,"title":"MANAGEMENT BRIEFING","textShapes":10}
+{"kind":"textbox","id":"sh/lw3y9sji","slide":1,"text":"MANAGEMENT BRIEFING","textPreview":"MANAGEMENT BRIEFING","textChars":19,"textLines":1,"bbox":[70,50,400,24]}
+{"kind":"textbox","id":"sh/ytcfyxkr","slide":1,"text":"Banking Login Incident","textPreview":"Banking Login Incident","textChars":22,"textLines":1,"bbox":[70,85,1140,65]}
+{"kind":"textbox","id":"sh/zulg721c","slide":1,"text":"What the evidence proves — and what it does not","textPreview":"What the evidence proves — and what it does not","textChars":47,"textLines":1,"bbox":[70,150,1100,40]}
+{"kind":"textbox","id":"sh/8zeh47it","slide":1,"text":"Banking Login Incident Demo | Evidence-bounded","textPreview":"Banking Login Incident Demo | Evidence-bounded","textChars":46,"textLines":1,"bbox":[70,682,500,18]}
+{"kind":"textbox","id":"sh/9knydcje","slide":1,"text":"Before-fix load scenario | 28 Aug 2026 UTC","textPreview":"Before-fix load scenario | 28 Aug 2026 UTC","textChars":42,"textLines":1,"bbox":[70,220,650,34]}
+{"kind":"textbox","id":"sh/mxcz2x03","slide":1,"text":"248","textPreview":"248","textChars":3,"textLines":1,"bbox":[70,305,220,90]}
+{"kind":"textbox","id":"sh/7ylgb21o","slide":1,"text":"technical 5xx login failures","textPreview":"technical 5xx login failures","textChars":28,"textLines":1,"bbox":[70,400,310,28]}
+{"kind":"textbox","id":"sh/wneh87i5","slide":1,"text":"9.92% of 2,500 login attempts","textPreview":"9.92% of 2,500 login attempts","textChars":29,"textLines":1,"bbox":[70,435,360,28]}
+{"kind":"shape","id":"sh/honyhcjq","slide":1,"bbox":[720,260,420,245]}
+{"kind":"textbox","id":"sh/p0zmtkf2","slide":1,"text":"Decision framing","textPreview":"Decision framing","textChars":16,"textLines":1,"bbox":[750,290,320,30]}
+{"kind":"textbox","id":"sh/ozqlkfeh","slide":1,"text":"• 900 denials were expected security/business outcomes\n• 61×503 directly correlate to DATABASE_UNAVAILABLE\n• 187×500 directly correlate to auth exceptions\n• Do not treat a source-level root cause as confirmed","textPreview":"• 900 denials were expected security/business outcomes | • 61×503 directly correlate to DATABASE_UNAVAILABLE | • 187×500 directly correla...","textChars":208,"textLines":4,"bbox":[750,340,340,135]}
+{"kind":"notes","id":"nt/q2rj24","slide":1,"text":""}
+{"kind":"slide","id":"sl/4c2zv1","slide":2,"title":"HEADLINE","textShapes":9}
+{"kind":"textbox","id":"sh/6h4fqxkv","slide":2,"text":"HEADLINE","textPreview":"HEADLINE","textChars":8,"textLines":1,"bbox":[70,50,400,24]}
+{"kind":"textbox","id":"sh/tkvelsj6","slide":2,"text":"Two failure signatures, one unresolved root cause","textPreview":"Two failure signatures, one unresolved root cause","textChars":49,"textLines":1,"bbox":[70,85,1140,65]}
+{"kind":"textbox","id":"sh/sjmxs72l","slide":2,"text":"Direct evidence separates symptoms from causal certainty","textPreview":"Direct evidence separates symptoms from causal certainty","textChars":56,"textLines":1,"bbox":[70,150,1100,40]}
+{"kind":"textbox","id":"sh/fmdwn21c","slide":2,"text":"Banking Login Incident Demo | Evidence-bounded","textPreview":"Banking Login Incident Demo | Evidence-bounded","textChars":46,"textLines":1,"bbox":[70,682,500,18]}
+{"kind":"shape","id":"sh/el4fuxkr","slide":2,"bbox":[70,230,530,280]}
+{"kind":"textbox","id":"sh/18fepcji","slide":2,"text":"503 path — confirmed","textPreview":"503 path — confirmed","textChars":20,"textLines":1,"bbox":[100,260,380,30]}
+{"kind":"textbox","id":"sh/g76xw72x","slide":2,"text":"61 login attempts\nDATABASE_UNAVAILABLE\ndatabase_error → gateway 503\nfast failure: 80.74 ms average","textPreview":"61 login attempts | DATABASE_UNAVAILABLE | database_error → gateway 503 | fast failure: 80.74 ms average","textChars":98,"textLines":4,"bbox":[100,315,390,140]}
+{"kind":"shape","id":"sh/3axwrm18","slide":2,"bbox":[670,230,530,280]}
+{"kind":"textbox","id":"sh/29ofyhk3","slide":2,"text":"500 path — confirmed","textPreview":"500 path — confirmed","textChars":20,"textLines":1,"bbox":[700,260,380,30]}
+{"kind":"textbox","id":"sh/sn2tg7ix","slide":2,"text":"187 login attempts\nauthentication_exception\nauth_service → gateway 500\nslowest class: 186.29 ms average","textPreview":"187 login attempts | authentication_exception | auth_service → gateway 500 | slowest class: 186.29 ms average","textChars":103,"textLines":4,"bbox":[700,315,400,140]}
+{"kind":"textbox","id":"sh/tovupczi","slide":2,"text":"Strong hypothesis: both paths reflect a shared dependency/resilience or exception-handling issue. No stack traces establish a single source-level root cause.","textPreview":"Strong hypothesis: both paths reflect a shared dependency/resilience or exception-handling issue. No stack traces establish a single sour...","textChars":157,"textLines":1,"bbox":[70,555,1110,50]}
+{"kind":"notes","id":"nt/4c2zv1","slide":2,"text":""}
+{"kind":"slide","id":"sl/j0jw1t","slide":3,"title":"IMPACT","textShapes":11}
+{"kind":"textbox","id":"sh/yxovuh47","slide":3,"text":"IMPACT","textPreview":"IMPACT","textChars":6,"textLines":1,"bbox":[70,50,400,24]}
+{"kind":"textbox","id":"sh/lkze5w3i","slide":3,"text":"Customer impact: 117 test users experienced technical failure","textPreview":"Customer impact: 117 test users experienced technical failure","textChars":61,"textLines":1,"bbox":[70,85,1140,65]}
+{"kind":"textbox","id":"sh/kjqxwrmx","slide":3,"text":"Sessions were created only on successful login","textPreview":"Sessions were created only on successful login","textChars":46,"textLines":1,"bbox":[70,150,1100,40]}
+{"kind":"textbox","id":"sh/7mhw7mlo","slide":3,"text":"Banking Login Incident Demo | Evidence-bounded","textPreview":"Banking Login Incident Demo | Evidence-bounded","textChars":46,"textLines":1,"bbox":[70,682,500,18]}
+{"kind":"textbox","id":"sh/6l8fyh43","slide":3,"text":"1,352","textPreview":"1,352","textChars":5,"textLines":1,"bbox":[85,245,190,70]}
+{"kind":"textbox","id":"sh/toze9w3u","slide":3,"text":"successful logins","textPreview":"successful logins","textChars":17,"textLines":1,"bbox":[85,318,220,26]}
+{"kind":"textbox","id":"sh/8nqx0rm9","slide":3,"text":"900","textPreview":"900","textChars":3,"textLines":1,"bbox":[420,245,190,70]}
+{"kind":"textbox","id":"sh/vq1wb6lk","slide":3,"text":"expected security / business denials","textPreview":"expected security / business denials","textChars":36,"textLines":1,"bbox":[420,318,300,26]}
+{"kind":"textbox","id":"sh/up8f214z","slide":3,"text":"248","textPreview":"248","textChars":3,"textLines":1,"bbox":[865,245,190,70]}
+{"kind":"textbox","id":"sh/8ritcvup","slide":3,"text":"technical 5xx outcomes","textPreview":"technical 5xx outcomes","textChars":22,"textLines":1,"bbox":[865,318,250,26]}
+{"kind":"textbox","id":"sh/9sru50va","slide":3,"text":"Confirmed finding — failed login rows contain no session ID. Successful logins created 1,352 sessions and returned dashboards.","textPreview":"Confirmed finding — failed login rows contain no session ID. Successful logins created 1,352 sessions and returned dashboards.","textChars":126,"textLines":1,"bbox":[85,430,1050,45]}
+{"kind":"notes","id":"nt/j0jw1t","slide":3,"text":""}
+{"kind":"slide","id":"sl/q88zbz","slide":4,"title":"TIMELINE","textShapes":6}
+{"kind":"textbox","id":"sh/7ixgvu9o","slide":4,"text":"TIMELINE","textPreview":"TIMELINE","textChars":8,"textLines":1,"bbox":[70,50,400,24]}
+{"kind":"textbox","id":"sh/sj6x4za9","slide":4,"text":"Incident timeline","textPreview":"Incident timeline","textChars":17,"textLines":1,"bbox":[70,85,1140,65]}
+{"kind":"textbox","id":"sh/tkzyx4ru","slide":4,"text":"Login-only view; UTC","textPreview":"Login-only view; UTC","textChars":20,"textLines":1,"bbox":[70,150,1100,40]}
+{"kind":"textbox","id":"sh/idofy5s7","slide":4,"text":"Banking Login Incident Demo | Evidence-bounded","textPreview":"Banking Login Incident Demo | Evidence-bounded","textChars":46,"textLines":1,"bbox":[70,682,500,18]}
+{"kind":"shape","id":"sh/kf6x0fad","slide":4,"bbox":[880,220,320,360]}
+{"kind":"textbox","id":"sh/5gfytkry","slide":4,"text":"Phases","textPreview":"Phases","textChars":6,"textLines":1,"bbox":[910,250,160,26]}
+{"kind":"textbox","id":"sh/298za9sr","slide":4,"text":"Normal\n01:48:09–10\n5 requests; no 5xx\n\nDegradation\n01:48:10–01:49:29\n7.1–12.8% 5xx\n\nRecovery\nNot demonstrable\n(no sustained post-load traffic)","textPreview":"Normal | 01:48:09–10 | 5 requests; no 5xx |  | Degradation | 01:48:10–01:49:29 | 7.1–12.8% 5xx |  | Recovery | Not demonstrable | (no sus...","textChars":142,"textLines":11,"bbox":[910,300,230,250]}
+{"kind":"chart","id":"ch/ra983ed4","slide":4,"name":"","chartType":"line","bbox":[70,220,760,360]}
+{"kind":"notes","id":"nt/q88zbz","slide":4,"text":""}
+{"kind":"slide","id":"sl/5bll38","slide":5,"title":"CLASSIFICATION","textShapes":6}
+{"kind":"textbox","id":"sh/q9436p0n","slide":5,"text":"CLASSIFICATION","textPreview":"CLASSIFICATION","textChars":14,"textLines":1,"bbox":[70,50,400,24]}
+{"kind":"textbox","id":"sh/dcfmh4ze","slide":5,"text":"Do not count policy outcomes as technical defects","textPreview":"Do not count policy outcomes as technical defects","textChars":49,"textLines":1,"bbox":[70,85,1140,65]}
+{"kind":"textbox","id":"sh/sb658zit","slide":5,"text":"Security and business logic generated 900 expected denials","textPreview":"Security and business logic generated 900 expected denials","textChars":58,"textLines":1,"bbox":[70,150,1100,40]}
+{"kind":"textbox","id":"sh/3md4bu1w","slide":5,"text":"Banking Login Incident Demo | Evidence-bounded","textPreview":"Banking Login Incident Demo | Evidence-bounded","textChars":46,"textLines":1,"bbox":[70,682,500,18]}
+{"kind":"shape","id":"sh/58vmd4j2","slide":5,"bbox":[780,230,410,320]}
+{"kind":"textbox","id":"sh/47ml4zih","slide":5,"text":"Confirmed expected outcomes","textPreview":"Confirmed expected outcomes","textChars":27,"textLines":1,"bbox":[810,260,330,28]}
+{"kind":"textbox","id":"sh/nih4nehg","slide":5,"text":"401  Invalid credentials\n403  Disabled account\n423  Locked account\n\nThese statuses are explicitly logged by the security component as expected authentication outcomes.","textPreview":"401  Invalid credentials | 403  Disabled account | 423  Locked account |  | These statuses are explicitly logged by the security componen...","textChars":167,"textLines":5,"bbox":[810,315,330,180]}
+{"kind":"chart","id":"ch/yt0fyl8v","slide":5,"name":"","chartType":"bar","bbox":[70,230,650,320]}
+{"kind":"notes","id":"nt/5bll38","slide":5,"text":""}
+{"kind":"slide","id":"sl/bmshvi","slide":6,"title":"ROOT CAUSE","textShapes":11}
+{"kind":"textbox","id":"sh/j2hkbadk","slide":6,"text":"ROOT CAUSE","textPreview":"ROOT CAUSE","textChars":10,"textLines":1,"bbox":[70,50,400,24]}
+{"kind":"textbox","id":"sh/43qlkfu5","slide":6,"text":"Root cause assessment","textPreview":"Root cause assessment","textChars":21,"textLines":1,"bbox":[70,85,1140,65]}
+{"kind":"textbox","id":"sh/54j2d0vq","slide":6,"text":"Use the confidence label to govern action and communication","textPreview":"Use the confidence label to govern action and communication","textChars":59,"textLines":1,"bbox":[70,150,1100,40]}
+{"kind":"textbox","id":"sh/6ps3m5cb","slide":6,"text":"Banking Login Incident Demo | Evidence-bounded","textPreview":"Banking Login Incident Demo | Evidence-bounded","textChars":46,"textLines":1,"bbox":[70,682,500,18]}
+{"kind":"textbox","id":"sh/rq1kfadg","slide":6,"text":"Confirmed finding","textPreview":"Confirmed finding","textChars":17,"textLines":1,"bbox":[90,235,290,32]}
+{"kind":"textbox","id":"sh/sralofu1","slide":6,"text":"503 is directly tied to database unavailability; 500 is directly tied to an unhandled authentication exception.","textPreview":"503 is directly tied to database unavailability; 500 is directly tied to an unhandled authentication exception.","textChars":111,"textLines":1,"bbox":[90,285,420,110]}
+{"kind":"textbox","id":"sh/tsj2hkvm","slide":6,"text":"Strong hypothesis","textPreview":"Strong hypothesis","textChars":17,"textLines":1,"bbox":[520,235,290,32]}
+{"kind":"textbox","id":"sh/mtojalcr","slide":6,"text":"The failure paths likely share a resilience or exception-handling flaw under the incident condition.","textPreview":"The failure paths likely share a resilience or exception-handling flaw under the incident condition.","textChars":100,"textLines":1,"bbox":[520,285,300,110]}
+{"kind":"textbox","id":"sh/nuxk3qdc","slide":6,"text":"Weak hypothesis","textPreview":"Weak hypothesis","textChars":15,"textLines":1,"bbox":[900,235,240,32]}
+{"kind":"textbox","id":"sh/ru9k361g","slide":6,"text":"The database condition alone caused every 500. Evidence does not prove this.","textPreview":"The database condition alone caused every 500. Evidence does not prove this.","textChars":76,"textLines":1,"bbox":[900,285,250,110]}
+{"kind":"textbox","id":"sh/6t0ju1kv","slide":6,"text":"Unrelated noise: nine audit-write failures retained login results; later UI/404 events are outside the load window.","textPreview":"Unrelated noise: nine audit-write failures retained login results; later UI/404 events are outside the load window.","textChars":115,"textLines":1,"bbox":[90,505,970,30]}
+{"kind":"notes","id":"nt/bmshvi","slide":6,"text":""}
+{"kind":"slide","id":"sl/vnzcld","slide":7,"title":"ENGINEERING ACTIONS","textShapes":9}
+{"kind":"textbox","id":"sh/z6dw72p8","slide":7,"text":"ENGINEERING ACTIONS","textPreview":"ENGINEERING ACTIONS","textChars":19,"textLines":1,"bbox":[70,50,400,24]}
+{"kind":"textbox","id":"sh/07mxgnqt","slide":7,"text":"Recommended engineering handoff","textPreview":"Recommended engineering handoff","textChars":31,"textLines":1,"bbox":[70,85,1140,65]}
+{"kind":"textbox","id":"sh/18ve9s7e","slide":7,"text":"Immediate diagnostic and regression focus","textPreview":"Immediate diagnostic and regression focus","textChars":41,"textLines":1,"bbox":[70,150,1100,40]}
+{"kind":"textbox","id":"sh/q14fad8r","slide":7,"text":"Banking Login Incident Demo | Evidence-bounded","textPreview":"Banking Login Incident Demo | Evidence-bounded","textChars":46,"textLines":1,"bbox":[70,682,500,18]}
+{"kind":"shape","id":"sh/r2dw3ipc","slide":7,"bbox":[70,225,540,340]}
+{"kind":"textbox","id":"sh/c3mxcnqx","slide":7,"text":"Inspect","textPreview":"Inspect","textChars":7,"textLines":1,"bbox":[100,255,200,28]}
+{"kind":"textbox","id":"sh/d4ve5s7i","slide":7,"text":"auth_service exception boundary\ndatabase availability/error translation\n/api/login status mapping\ncorrelation/log context\nsession non-creation on failure","textPreview":"auth_service exception boundary | database availability/error translation | /api/login status mapping | correlation/log context | session...","textChars":153,"textLines":5,"bbox":[100,310,390,180]}
+{"kind":"shape","id":"sh/2dkf6d8v","slide":7,"bbox":[670,225,540,340]}
+{"kind":"textbox","id":"sh/3etwzyp0","slide":7,"text":"Accept","textPreview":"Accept","textChars":6,"textLines":1,"bbox":[700,255,200,28]}
+{"kind":"textbox","id":"sh/f6lkbi50","slide":7,"text":"Controlled 503 for database unavailable\nNo leaked 500 for handled dependency errors\n401/403/423 remain expected outcomes\nEnd-to-end correlation preserved\nLoad regression checks 5xx & p95","textPreview":"Controlled 503 for database unavailable | No leaked 500 for handled dependency errors | 401/403/423 remain expected outcomes | End-to-end...","textChars":186,"textLines":5,"bbox":[700,310,410,180]}
+{"kind":"textbox","id":"sh/e5c32d4f","slide":7,"text":"Do not close the RCA as confirmed until dependency telemetry and exception detail reproduce the causal path.","textPreview":"Do not close the RCA as confirmed until dependency telemetry and exception detail reproduce the causal path.","textChars":108,"textLines":1,"bbox":[70,600,1080,35]}
+{"kind":"notes","id":"nt/vnzcld","slide":7,"text":""}

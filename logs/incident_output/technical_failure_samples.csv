@@ -1,0 +1,11 @@
+correlation_id,session_id,username,status,latency_ms,error_signature
+caccf91d-d139-4e55-8ab6-3d25756d3fc3,,user056,500,219.99,Internal Server Error; Unhandled authentication exception
+0748c45b-b1db-4fec-8076-7762d6e3382c,,user150,500,166.66,Internal Server Error; Unhandled authentication exception
+c53bec62-6042-4dbe-a8df-c7ba95659faa,,user150,500,150.37,Internal Server Error; Unhandled authentication exception
+1aa22653-f6ad-4135-a3c3-0a0e82515193,,user143,500,192.67,Internal Server Error; Unhandled authentication exception
+b4a29097-755b-4909-83c2-cfc8c2a7090a,,user034,500,202.03,Internal Server Error; Unhandled authentication exception
+1c5753db-4c1e-4915-9d27-f8dbef70f160,,user144,503,69.15,DATABASE_UNAVAILABLE
+01d9935d-0a77-4075-9525-3ecbbd0e3c35,,user062,503,70.23,DATABASE_UNAVAILABLE
+f8c19ce8-976e-4bbd-a661-43a5508b6990,,user049,503,106.37,DATABASE_UNAVAILABLE
+48c1f18c-26d7-437a-bcf3-79c58e1997d8,,user011,503,47.47,DATABASE_UNAVAILABLE
+dc789afa-7eea-4b02-86af-f2276061b15e,,user021,503,41.81,DATABASE_UNAVAILABLE
